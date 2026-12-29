@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -22,3 +23,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+=======
+.DS_Store
+Thumbs.db
+.vscode/
+>>>>>>> 82d9931fd93023a884f0c5c7ce8725f6d3830a32
